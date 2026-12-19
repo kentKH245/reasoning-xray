@@ -1,5 +1,11 @@
 # Reasoning X-Ray (`reasoning-xray`)
 
+
+
+https://github.com/user-attachments/assets/f3243990-edcd-4c5e-9705-5a95df7e9a89
+
+
+
 **See inside any AI's reasoning chain, pinpoint the exact step where logic fractures, and veto bad sources without code, plugins, or model training.**
 
 Standard AI answers hide their flaws behind confident wording. `reasoning-xray` is a single pure-Markdown skill (`SKILL.md`) that works across Gemini, Claude, ChatGPT, DeepSeek, Qwen, and local models to run a lightweight 4-step check: **pick effort -> test two angles -> grade each step blindly with a 1-line proof -> repair only the broken step (or veto/escalate).**
